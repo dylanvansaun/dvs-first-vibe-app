@@ -52,7 +52,7 @@ const MOODS = {
   },
   inspirational: {
     label: 'Inspirational',
-    color: '#8E44AD',
+    color: '#18eed9ff',
     apiTag: 'inspirational',
     fallbackQuotes: [
       { text: 'The best way to predict the future is to create it.', author: 'Abraham Lincoln' },
